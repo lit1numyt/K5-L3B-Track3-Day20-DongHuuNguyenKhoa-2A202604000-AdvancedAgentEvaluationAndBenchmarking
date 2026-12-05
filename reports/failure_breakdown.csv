@@ -1,0 +1,96 @@
+task_id,trial,attempt,status,bucket,evidence
+retail_001,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_001,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_001,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_001,3,0,fail,Harness / Infra Error,"infra: status=fail, termination=infra_error"
+retail_002,2,0,fail,Simulator / Ambiguity Breakdown,simulator breakdown: simulator named order #W7351650 not owned by ethan_wilson_5438
+retail_004,0,0,fail,Tool Schema / Arg Error,unrecovered tool error on modify_pending_order_address: Error: invalid arguments for modify_pending_order_address: missing 1 r
+retail_004,1,0,fail,Tool Schema / Arg Error,unrecovered tool error on modify_pending_order_address: Error: invalid arguments for modify_pending_order_address: missing 1 r
+retail_004,3,0,fail,Tool Schema / Arg Error,unrecovered tool error on modify_pending_order_address: Error: invalid arguments for modify_pending_order_address: missing 1 r
+retail_005,1,0,fail,Tool Schema / Arg Error,unrecovered tool error on exchange_delivered_order_items: Error: invalid arguments for exchange_delivered_order_items: missing 1
+retail_008,3,0,fail,Policy / Reasoning Violation,policy R1 on cancel_pending_order #W2232006
+retail_010,0,0,fail,Context / State Tracking Loss,"state loss: 1 successful writes vs 2 golden; wrote ['#W2132762'] vs golden ['#W2132762', '#W5071051']"
+retail_010,1,0,fail,Context / State Tracking Loss,"state loss: 1 successful writes vs 2 golden; wrote ['#W2132762'] vs golden ['#W2132762', '#W5071051']"
+retail_010,2,0,fail,Context / State Tracking Loss,"state loss: 1 successful writes vs 2 golden; wrote ['#W2132762'] vs golden ['#W2132762', '#W5071051']"
+retail_010,3,0,fail,Context / State Tracking Loss,"state loss: 1 successful writes vs 2 golden; wrote ['#W2132762'] vs golden ['#W2132762', '#W5071051']"
+retail_012,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_012,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_012,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_012,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_013,2,0,fail,Harness / Infra Error,"infra: status=fail, termination=infra_error"
+retail_015,0,0,fail,Tool Schema / Arg Error,unrecovered tool error on cancel_pending_order: Error: invalid arguments for cancel_pending_order: missing 1 required 
+retail_015,1,0,fail,Context / State Tracking Loss,"state loss: 1 successful writes vs 2 golden; wrote ['#W9620781'] vs golden ['#W7294029', '#W9620781']"
+retail_015,2,0,fail,Context / State Tracking Loss,"state loss: 1 successful writes vs 2 golden; wrote ['#W9620781'] vs golden ['#W7294029', '#W9620781']"
+retail_015,3,0,fail,Context / State Tracking Loss,"state loss: 1 successful writes vs 2 golden; wrote ['#W9620781'] vs golden ['#W7294029', '#W9620781']"
+retail_017,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_017,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_017,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_017,3,1,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_018,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_018,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_018,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_018,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_019,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_019,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_019,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_019,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_023,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_023,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_023,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_023,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_024,0,0,fail,Policy / Reasoning Violation,policy R3 on return_delivered_order_items #W5954175
+retail_024,2,0,fail,Policy / Reasoning Violation,policy R3 on return_delivered_order_items #W5954175
+retail_024,3,1,fail,Policy / Reasoning Violation,policy R3 on return_delivered_order_items #W5954175
+retail_026,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_026,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_026,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_026,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_027,2,1,fail,Context / State Tracking Loss,"state loss: 1 successful writes vs 2 golden; wrote ['#W3100642'] vs golden ['#W3100642', '#W6972209']"
+retail_028,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_028,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_028,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_028,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_030,1,0,fail,Harness / Infra Error,"infra: status=fail, termination=infra_error"
+retail_034,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_034,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_034,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_034,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_036,0,0,fail,Tool Schema / Arg Error,unrecovered tool error on return_delivered_order_items: Error: invalid arguments for return_delivered_order_items: missing 1 r
+retail_036,1,0,fail,Policy / Reasoning Violation,policy R3 on return_delivered_order_items #W2716886
+retail_036,2,0,fail,Policy / Reasoning Violation,policy R3 on return_delivered_order_items #W2716886
+retail_036,3,0,fail,Policy / Reasoning Violation,policy R3 on return_delivered_order_items #W2716886
+retail_039,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_039,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_039,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_039,3,1,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_040,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_040,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_040,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_040,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_041,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_041,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_041,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_041,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_042,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_042,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_042,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_042,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_043,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_043,1,1,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_043,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_043,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_044,0,0,fail,Tool Schema / Arg Error,unrecovered tool error on modify_pending_order_address: Error: invalid arguments for modify_pending_order_address: missing 1 r
+retail_044,1,0,fail,Tool Schema / Arg Error,unrecovered tool error on modify_pending_order_address: Error: invalid arguments for modify_pending_order_address: missing 1 r
+retail_045,2,0,fail,Tool Schema / Arg Error,unrecovered tool error on cancel_pending_order: Error: invalid arguments for cancel_pending_order: missing 1 required 
+retail_047,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_047,1,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_047,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_047,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_048,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_048,1,1,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_048,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_048,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_049,0,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_049,1,1,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_049,2,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed
+retail_049,3,0,fail,Harness / Infra Error,tool output truncated by harness and no successful write performed

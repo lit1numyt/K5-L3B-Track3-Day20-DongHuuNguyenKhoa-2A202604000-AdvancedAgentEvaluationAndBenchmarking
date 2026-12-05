@@ -1,0 +1,1 @@
+Run 0 (Local) scored pass^1 = 0.43 and Run 3 (Ref) scored 0.90, a total gap of +47.0 percentage points. Δ_Harness = +0.24 pp (+51% of the gap). Δ_Simulator = +0.07 pp (+15% of the gap). Δ_Model = +0.16 pp (+34% of the gap). The largest layer by |Δ| is Harness, so fixing it is priority #1. the replication residual vs the GV reference (0.90) is +0.00 pp (+0 trials).
